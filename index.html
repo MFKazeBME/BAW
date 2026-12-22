@@ -1,10 +1,11 @@
 <!-- Edgar Danyael Arellano Hernandez -->
-<!-- 220448792 -->
+<!-- github.com/MFKazeBME -->
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Referencias del cartel sobre neuroprótesis del habla presentado en la Semana Internacional del Cerebro CUCEI 2026.">
 <title>Referencias — Neuroprótesis del Habla | BAW CUCEI 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Source+Sans+3:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -304,7 +305,7 @@ footer{text-align:center;padding:2rem 1.5rem;border-top:1px solid var(--border);
 
 <script>
 // Edgar Danyael Arellano Hernandez
-// 220448792
+// github.com/MFKazeBME
 const AudioCtx=window.AudioContext||window.webkitAudioContext;let audioCtx;
 function initAudio(){audioCtx||(audioCtx=new AudioCtx)}
 function playTone(f,d,v=.04,t='sine'){if(!audioCtx)return;const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type=t;o.frequency.setValueAtTime(f,audioCtx.currentTime);g.gain.setValueAtTime(v,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+d);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+d)}
