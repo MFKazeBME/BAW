@@ -1,10 +1,11 @@
 <!-- Edgar Danyael Arellano Hernandez -->
-<!-- 220448792 -->
+<!-- github.com/MFKazeBME -->
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Referencias del cartel sobre neuroprótesis del habla presentado en la Semana Internacional del Cerebro CUCEI 2026.">
 <title>Referencias — Neuroprótesis del Habla | BAW CUCEI 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Source+Sans+3:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -226,7 +227,7 @@ footer{text-align:center;padding:2rem 1.5rem;border-top:1px solid var(--border);
 
     <div class="ref-item">
       <span class="ref-number">5</span>
-      <div class="ref-text">Kunz, E. M., Meschede-Krasa, B., et al. <span class="ref-year">(2025)</span>. Inner speech in motor cortex and implications for speech neuroprostheses. <span class="ref-journal">Cell, 188</span>(17), 4658.
+      <div class="ref-text">Kunz, E. M., Abramovich Krasa, B., Kamdar, F., Avansino, D. T., Hahn, N., Yoon, S., Singh, A., Nason-Tomaszewski, S. R., Card, N. S., Jude, J. J., Jacques, B. G., Bechefsky, P. H., Iacobacci, C., Hochberg, L. R., Rubin, D. B., Williams, Z. M., Brandman, D. M., Stavisky, S. D., AuYong, N., . . . Willett, F. R. <span class="ref-year">(2025)</span>. Inner speech in motor cortex and implications for speech neuroprostheses. <span class="ref-journal">Cell, 188</span>(17), 4658–4673.e17.
         <br><a class="ref-doi" href="https://doi.org/10.1016/j.cell.2025.06.015" target="_blank" rel="noopener">doi.org/10.1016/j.cell.2025.06.015</a>
         <div class="tags"><span class="tag p">Neuroética</span><span class="tag">Habla interna</span><span class="tag">Contraseña neural</span></div>
       </div>
@@ -304,7 +305,7 @@ footer{text-align:center;padding:2rem 1.5rem;border-top:1px solid var(--border);
 
 <script>
 // Edgar Danyael Arellano Hernandez
-// 220448792
+// github.com/MFKazeBME
 const AudioCtx=window.AudioContext||window.webkitAudioContext;let audioCtx;
 function initAudio(){audioCtx||(audioCtx=new AudioCtx)}
 function playTone(f,d,v=.04,t='sine'){if(!audioCtx)return;const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type=t;o.frequency.setValueAtTime(f,audioCtx.currentTime);g.gain.setValueAtTime(v,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+d);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+d)}
